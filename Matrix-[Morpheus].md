@@ -1,6 +1,6 @@
 I imagine that right now, you’re feeling a bit like Alice. Hmm? 
 
-Tumbling down the rabbit hole? … I see it in your eyes.
+Tumbling down the rabbit hole? I see it in your eyes.
 
 You have the look of a man who accepts what he sees because he is expecting to wake up. 
 
