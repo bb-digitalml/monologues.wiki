@@ -68,7 +68,7 @@ You’re better than everything I have,
 is that right?    
 And what, being with you is going to make me happy?   
 
-**MICHAEL**
+**MICHAEL**    
 Yes, for God’s sake, yes.
 
 **EMILY**
