@@ -71,9 +71,6 @@ And what, being with you is going to make me happy?
 **MICHAEL**
 Yes, for God’s sake, yes.
 
-**MICHAEL**   
-Yes, for God’s sake, yes.   
-
 **EMILY**
 Life isn’t that simple, Michael.      
 There’s a life that has to be led      
