@@ -83,10 +83,10 @@ It might not be right for you, you
 may not agree with it. But it’s   
 right for me.   
 
-**MICHAEL**
+**MICHAEL**   
 Emily, don’t do this -   
 
-**EMILY**
+**EMILY**    
 If you love me, you’ll keep your promise... 
 I won’t see you again.    
 I wish you the best, I really do.
