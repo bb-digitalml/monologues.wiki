@@ -5,7 +5,7 @@ What’s the matter, man?
 Quiet down, nothin’s the matter.  
 Did you bring it?
 
-**MAX**
+**MAX**  
 Yeah.
 
 **TOMMY**  
@@ -14,61 +14,59 @@ Whoa, whoa, put that away, what the hell are ya doin?
 **MAX**  
 It’s nothin -
 
-**TOMMY**
+**TOMMY**  
 Just put it away.  
-Max lowers the bag back under the table.  
 
-**MAX**
-It’s just ca -  
+**MAX**    
+It’s just cash -  
 
-**TOMMY**
-I know what it is.  
-Tommy looks around again, paranoid.  
+**TOMMY**    
+I know what it is.    
 
-**MAX**
+**MAX**  
 Tommy... are you in some sorta trouble, man?  
 
-**TOMMY**
+**TOMMY**    
 Just hand it to me under the table, okay?
 
-**MAX**
+**MAX**  
 It’s all there Tommy. I told you I got you.
 
-**TOMMY**  
+**TOMMY**    
 Thanks, man. You just never know. See ya around.
 
-**MAX**
+**MAX**  
 Wait a sec, can’t you tell me what the hell is going on?   
 You owe me that.  
 
-**TOMMY**
+**TOMMY**  
 I don’t want to get you involved.
 
-**MAX**
+**MAX**  
 I just loaned you 5 grand, I’m involved whether I like it or not.  
 But I deserve to know what I’m involved in.
 
-**TOMMY**  
+**TOMMY**    
 You ever hear of the “Under Ring?”  
 
-**MAX**
+**MAX**  
 Of course, but that’s just a myth. Why?
 
-**TOMMY**
+**TOMMY**  
 It’s not. It’s real.  
 
-**MAX**
-Are you telling me that you, and now my money, 
+**MAX**  
+Are you telling me that you, and now my money,   
 are involved in the biggest underground crime ring right in the US?
 
-**TOMMY**
+**TOMMY**  
 Me, not you. I’ll have your money back in 2 days.
 
-**MAX**
+**MAX**  
 How? How can I trust you?  
 
-**TOMMY**
+**TOMMY**  
 Because if I don’t, I’ll be dead.
 
-**MAX**
+**MAX**  
 Tommy, what’d you do? What’d you do?
