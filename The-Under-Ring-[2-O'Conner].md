@@ -1,3 +1,40 @@
+What's the matter. Yeah.   
+It's nothing. It's cash.  
+ 
+Some sort of trouble.  
+What the hell is going on?   
+
+5 grand.  
+
+Myth. 
+Involved biggest crime ring. 
+
+How, how.   
+What'd you do. What'd you do.  
+
+----
+
+What's the matter. Yeah.  
+*Take something out*  
+It's nothing. It's just cash.  
+
+Tommy, are you in some sort of trouble man?  
+It's all there man. I told you, I got you.  
+
+Wait a second, what the hell is going on man?  
+You owe me that.   
+
+I just loaned you 5 grand, I’m involved whether I like it or not.    
+But I deserve to know what I’m involved in.  
+
+Of course, but that’s just a myth. Why?  
+
+Are you telling me that you, and my money,     
+are involved in the biggest underground crime ring in the US?  
+
+How? How can I trust you?  
+Tommy, what’d you do? What’d you do? 
+
 **MAX**  
 What’s the matter, man?
 
